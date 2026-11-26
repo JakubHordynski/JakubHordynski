@@ -6,7 +6,7 @@ Cybersecurity student based in Wrocław, Poland. Building practical skills in de
 
 * **[Cybersecurity-projects](https://github.com/JakubHordynski/Cybersecurity-projects)** — Defensive tooling and security simulators.
 * **[DevOps-projects](https://github.com/JakubHordynski/DevOps-projects)** — Containerized service deployments, multi-stage Docker builds, reverse-proxy routing, and Linux server hardening scripts.
-* **[Cybersecurity-labs-notes](https://github.com/JakubHordynski/Cybersecurity-labs-notes)** — Technical write-ups, lab methodologies, and notes from TryHackMe and Linux system administration labs.
+* **[Cybersecurity-labs-notes](https://github.com/JakubHordynski/Cybersecurity-lab-notes)** — Technical write-ups, lab methodologies, and notes from TryHackMe and Linux system administration labs.
 
 #### Environment & Tooling
 
